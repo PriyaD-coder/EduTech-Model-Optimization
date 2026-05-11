@@ -19,6 +19,8 @@ The objective of this task is to optimize a machine learning model using:
 -A synthetic classification dataset was generated using Scikit-learn.
 
 ---
+## Outcome
+-<img width="1918" height="1005" alt="task13" src="https://github.com/user-attachments/assets/89154b9b-e7da-4d8b-9dd0-1fcf177b718d" />
 
 ## Steps Performed
 1. Generated dataset using `make_classification`
@@ -34,4 +36,3 @@ The objective of this task is to optimize a machine learning model using:
 Example:
 ```python
 {'max_depth': 10, 'n_estimators': 100}
-<img width="1918" height="1005" alt="task13" src="https://github.com/user-attachments/assets/f647013b-e26b-4f57-8b02-c79583daa0ac" />
